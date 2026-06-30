@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, MapPin, DollarSign, Calendar, IndianRupee } from 'lucide-react';
+import { ArrowLeft, MapPin, IndianRupeeIcon, Calendar, IndianRupee } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import { useAuth } from '../contexts/AuthContext';
 import { LocationPicker } from './LocationPicker';

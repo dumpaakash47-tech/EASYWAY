@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowLeft, Search, Phone, MapPin, DollarSign, Navigation, IndianRupeeIcon } from 'lucide-react';
+import { ArrowLeft, Search, Phone, MapPin, IndianRupee, Navigation, IndianRupeeIcon } from 'lucide-react';
 import { supabase } from '../lib/supabase';
 import { BookingModal } from './BookingModal';
 
